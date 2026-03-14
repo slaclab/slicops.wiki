@@ -1,5 +1,3 @@
-### Database Glossary
-
 **Beam Area**
 Section of the accelerator beamline that contains devices. Used to group devices within the database schema.
 
