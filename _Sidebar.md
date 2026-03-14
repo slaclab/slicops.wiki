@@ -1,5 +1,5 @@
 ## [Workshop March 16-20, 2026](Workshop-20260316)
-- [[Intro-Glossary]]
-- [[Concurrency-Glossary]]
-- [[Database-Glossary]]
-- [[State-Machine-Glossary]]
+- [Intro Glossary](Intro-Glossary)
+- [Concurrency Glossary](Concurrency-Glossary)
+- [Database Glossary](Database-Glossary)
+- [State-Machine Glossary](State-Machine-Glossary)
