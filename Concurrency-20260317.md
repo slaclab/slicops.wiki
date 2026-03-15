@@ -18,3 +18,13 @@ git add -f tests/count_calls_data/api.log
 git commit -am 'log processing with generators'
 git push
 ```
+
+### asyncio Producer Consumer (Slide 11)
+
+Update your branch with the example, which is in a test:
+
+```sh
+git show 20260317-t-11:tests/asyncio_test.py > tests/asyncio_test.py
+git commit -am 'asyncio producer-consumer'
+git push
+```
