@@ -1,3 +1,4 @@
+## SQLAlchemy API
 ``` python
 with _session() as s:
     query = (
@@ -8,6 +9,13 @@ with _session() as s:
             # <table>,
             # <clause>...
         )
+        # or a combine select/join
+        .select_from(
+            select.t.device.join(
+                # <table>,
+                # <clause>...
+            )
+        )
         .where(
             # <clause>...
         )
@@ -16,6 +24,7 @@ with _session() as s:
         )
     )
 ```
+## Simple one table query
 ```python
 with _session() as s:
     # the Sesion provides the Table metadata via "tables" or "t"
