@@ -41,10 +41,20 @@ git push
 
 ### Mock IOC for Tests (Slide 19)
 
-Update your hello with this template:
+Update your hello test with this template:
 
 ```sh
 git show 20260317-t-19:tests/sliclet/hello_test.py > tests/sliclet/hello_test.py
 git commit -am 'mock ioc template'
+git push
+```
+
+### threading Producer Consumer (Slide 22)
+
+Update your hello with this template:
+
+```sh
+git show 20260317-t-22:tests/threading_test.py > tests/threading_test.py
+git commit -am threading producer-consumer'
 git push
 ```
