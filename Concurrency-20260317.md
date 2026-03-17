@@ -28,3 +28,13 @@ git show 20260317-t-11:tests/asyncio_test.py > tests/asyncio_test.py
 git commit -am 'asyncio producer-consumer'
 git push
 ```
+
+### Show Acquire Status (Slide 15)
+
+Update your hello with this template:
+
+```sh
+git show 20260317-t-15:slicops/sliclet/hello.py > slicops/sliclet/hello.py
+git commit -am 'display acquire status'
+git push
+```
