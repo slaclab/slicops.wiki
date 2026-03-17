@@ -1,4 +1,4 @@
-### Log Processing with Generators (Slide 8)
+### Log Processing with Generators (Slide 9)
 
 Verify you environment
 
@@ -12,14 +12,14 @@ Update your branch with the example, which is in a test:
 
 ```sh
 mkdir tests/count_calls_data
-git show 20260317-t-08:tests/count_calls_test.py > tests/count_calls_test.py
-git show 20260317-t-08:tests/count_calls_data/api.log > tests/count_calls_data/api.log
+git show 20260317-t-09:tests/count_calls_test.py > tests/count_calls_test.py
+git show 20260317-t-09:tests/count_calls_data/api.log > tests/count_calls_data/api.log
 git add -f tests/count_calls_data/api.log
 git commit -am 'log processing with generators'
 git push
 ```
 
-### asyncio Producer Consumer (Slide 11)
+### asyncio Producer Consumer (Slide 12)
 
 Update your branch with the example, which is in a test:
 
