@@ -38,3 +38,13 @@ git show 20260317-t-15:slicops/sliclet/hello.py > slicops/sliclet/hello.py
 git commit -am 'display acquire status'
 git push
 ```
+
+### Mock IOC for Tests (Slide 19)
+
+Update your hello with this template:
+
+```sh
+git show 20260317-t-19:tests/sliclet/hello_test.py > tests/sliclet/hello_test.py
+git commit -am 'mock ioc template'
+git push
+```
