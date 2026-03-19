@@ -12,3 +12,8 @@ cd ~/src/slaclab/slicops
 bash etc/run.sh vue
 ```
 
+You can now select the CU_HXR beam path and then the VCC camera.
+<img width="800" height="510" alt="Untitled 2" src="https://github.com/user-attachments/assets/a9179b90-2ad0-4e5d-94c9-6cb0b7ad6880" />
+
+
+
